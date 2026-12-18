@@ -92,7 +92,7 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 .hero__art { position: relative; height: 460px; }
 .hex { position: absolute; clip-path: var(--hex); }
 .hex--big { width: 380px; aspect-ratio: 1.12; right: 0; top: 10px; background: var(--carvao); display: grid; place-items: center; }
-.hex--big img { width: 52%; filter: drop-shadow(0 12px 30px rgba(239,57,31,.5)); }
+.hex--big img { width: 44%; filter: drop-shadow(0 12px 30px rgba(239,57,31,.5)); }
 .hex--mid { width: 170px; aspect-ratio: 1.12; left: 10px; bottom: 30px; background: var(--degrade); }
 .hex--small { width: 80px; aspect-ratio: 1.12; left: 150px; top: 30px; background: var(--aco); }
 
@@ -252,4 +252,24 @@ div.work__img::after { content: ""; position: absolute; inset: 0; opacity: .14; 
   .footer__inner { flex-direction: column; align-items: flex-start; }
   .footer__mail { text-align: left; }
   .footer__bottom { flex-direction: column; }
+}
+
+/* Liderança (CEO) */
+.ceo { background: var(--branco); }
+.ceo__inner { display: grid; grid-template-columns: .7fr 1.3fr; gap: 4.5rem; align-items: center; }
+.ceo__badge { position: relative; display: grid; place-items: center; }
+.ceo__badge::before { content: ""; position: absolute; width: 78%; aspect-ratio: 1.12; clip-path: var(--hex); background: var(--degrade); transform: translate(14%, 12%); }
+.ceo__hex { position: relative; width: 78%; aspect-ratio: 1.12; clip-path: var(--hex); background: var(--carvao); display: grid; place-items: center; overflow: hidden; }
+.ceo__hex img { width: 100%; height: 100%; object-fit: cover; }
+.ceo__initials { font-family: var(--fonte-titulo); font-weight: 800; font-size: clamp(3rem, 7vw, 5.5rem); letter-spacing: -.03em; background: var(--degrade); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ceo h2 { margin-bottom: .15em; }
+.ceo__role { font-family: var(--fonte-titulo); font-weight: 600; color: var(--laranja); font-size: 1.15rem; }
+.ceo__text > p { color: var(--texto-suave); }
+.ceo__cv { display: grid; gap: .9rem; margin: 1.8rem 0 2.2rem; padding: 1.5rem 1.6rem; background: var(--concreto); border-left: 5px solid var(--aco); border-radius: 0 var(--raio) var(--raio) 0; }
+.ceo__cv strong { display: block; font-family: var(--fonte-titulo); color: var(--carvao); }
+.ceo__cv span { font-size: .92rem; color: var(--texto-suave); }
+.ceo__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 2rem; }
+@media (max-width: 920px) {
+  .ceo__inner { grid-template-columns: 1fr; gap: 2.5rem; }
+  .ceo__badge { max-width: 280px; margin: 0 auto; }
 }

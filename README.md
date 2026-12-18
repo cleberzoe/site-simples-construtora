@@ -38,7 +38,9 @@ assets/img/obras/     coloque aqui as fotos das obras
 `<img class="project__img" src="assets/img/obras/minha-obra.jpg" alt="Descrição da obra">`.
 Depois mude o título da seção de "Tipos de obra que executamos" para "Obras realizadas".
 
-**Telefone, WhatsApp, endereço, números e clientes:** ainda não estão no site porque não foram informados. Há um comentário na seção CONTATO mostrando onde incluir o WhatsApp.
+**CEO e WhatsApp:** a seção LIDERANÇA apresenta o CEO, Augusto Martins Ferreira, com dados do currículo Lattes. Os botões "Fale com um especialista" e "Converse com o Augusto" abrem o WhatsApp (62) 9 9308-0288 com uma mensagem pronta. Para trocar o número, procure `wa.me/5562993080288` no `index.html`. Para pôr uma foto no lugar das iniciais AM, siga o comentário no início da seção.
+
+**Endereço, números e clientes:** ainda não estão no site porque não foram informados.
 
 ## Formulário de contato
 
