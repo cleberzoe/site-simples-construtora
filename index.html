@@ -186,19 +186,36 @@
     </div>
   </section>
 
-  <!-- ================= COMO TRABALHAMOS ================= -->
-  <section class="section process" id="processo">
-    <div class="container">
-      <div class="section__head section__head--center reveal">
+  <!-- ================= COMO TRABALHAMOS (viagem na rolagem) =================
+       Ao rolar, a "câmera" voa pelas 4 cenas da obra. Para trocar textos, edite os <li> de .world__steps.
+       As ilustrações ficam em assets/img/mundo/cena-1.svg a cena-4.svg. -->
+  <section class="world world--static" id="processo" aria-label="Como trabalhamos">
+    <div class="world__sticky">
+      <div class="container world__head">
         <span class="tag">Como trabalhamos</span>
-        <h2>Quatro etapas. Nenhuma surpresa.</h2>
+        <h2>Da visita técnica à entrega, <em>sem surpresas.</em></h2>
       </div>
-      <ol class="timeline">
-        <li class="reveal"><span class="timeline__dot">1</span><h3>Visita técnica</h3><p>Entendemos a necessidade, o espaço e as restrições da operação.</p></li>
-        <li class="reveal"><span class="timeline__dot">2</span><h3>Proposta detalhada</h3><p>Escopo, cronograma e orçamento por etapa para a sua aprovação interna.</p></li>
-        <li class="reveal"><span class="timeline__dot">3</span><h3>Execução acompanhada</h3><p>Gestor dedicado e relatórios periódicos de andamento.</p></li>
-        <li class="reveal"><span class="timeline__dot">4</span><h3>Entrega e pós-obra</h3><p>Vistoria final, documentação completa e suporte de manutenção.</p></li>
+
+      <div class="world__viewport" aria-hidden="true">
+        <div class="world__map">
+          <svg class="world__path" viewBox="0 0 2600 1500" preserveAspectRatio="none">
+            <path d="M590 545 C 850 700, 950 1000, 1290 1045 S 1750 600, 1990 545 S 2300 1000, 2190 1045" />
+          </svg>
+          <img class="world__scene" src="assets/img/mundo/cena-1.svg" alt="" style="left:300px;top:300px" width="580" height="490">
+          <img class="world__scene" src="assets/img/mundo/cena-2.svg" alt="" style="left:1000px;top:800px" width="580" height="490">
+          <img class="world__scene" src="assets/img/mundo/cena-3.svg" alt="" style="left:1700px;top:300px" width="580" height="490">
+          <img class="world__scene" src="assets/img/mundo/cena-4.svg" alt="" style="left:1900px;top:800px" width="580" height="490">
+        </div>
+      </div>
+
+      <ol class="world__steps">
+        <li><span class="world__n">01</span><h3>Visita técnica</h3><p>Entendemos a necessidade, o terreno e as restrições da operação.</p></li>
+        <li><span class="world__n">02</span><h3>Proposta e estrutura</h3><p>Escopo, cronograma e orçamento por etapa. Aprovado, a estrutura sobe.</p></li>
+        <li><span class="world__n">03</span><h3>Execução acompanhada</h3><p>Gestor dedicado, segurança em dia e relatórios periódicos com fotos.</p></li>
+        <li><span class="world__n">04</span><h3>Entrega e pós-obra</h3><p>Vistoria final, documentação completa e suporte de manutenção.</p></li>
       </ol>
+
+      <div class="world__progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
     </div>
   </section>
 

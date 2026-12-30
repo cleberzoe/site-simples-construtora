@@ -42,6 +42,14 @@ Depois mude o título da seção de "Tipos de obra que executamos" para "Obras r
 
 **Endereço, números e clientes:** ainda não estão no site porque não foram informados.
 
+## Voo de câmera em "Como trabalhamos"
+
+Ao rolar a seção, uma "câmera" voa pelas 4 cenas da obra (terreno, estrutura, execução e entrega), inspirada na skill scroll-world, mas feita só com código, sem vídeo nem serviço pago.
+- Textos: edite os `<li>` dentro de `.world__steps` no `index.html`.
+- Ilustrações: `assets/img/mundo/cena-1.svg` a `cena-4.svg`. Pode trocar por outras imagens do mesmo tamanho (580 x 490).
+- Velocidade: em `css/style.css`, `--world-h: 520vh`. Aumente para um voo mais lento e diminua para um mais rápido.
+- Quem ativa "reduzir movimento" no sistema vê as 4 etapas em grade, sem animação.
+
 ## Formulário de contato
 
 Hoje o formulário abre o programa de e-mail do visitante com a mensagem pronta para `adm@simplesconstrutora.com` (o endereço fica no atributo `data-email` do formulário). Isso funciona em qualquer hospedagem, sem servidor.
