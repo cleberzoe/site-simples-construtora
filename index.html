@@ -38,7 +38,20 @@
   }
   </script>
 </head>
-<body>
+<body data-modo="voo" class="has-preview-bar">
+<!-- ================= SELETOR DE VISUALIZAÇÃO (prévia para avaliação) =================
+     Para remover depois da escolha: apague este bloco e deixe em <body data-modo="..."> o modo escolhido
+     ("voo" ou "convencional"). Também dá para abrir direto com ?modo=voo ou ?modo=convencional no endereço. -->
+<div class="preview-bar" role="region" aria-label="Modo de visualização">
+  <div class="container preview-bar__inner">
+    <span class="preview-bar__label">Prévia para avaliação · Modo de visualização:</span>
+    <div class="preview-bar__switch" role="group">
+      <button type="button" data-set-modo="convencional" aria-pressed="false">Convencional</button>
+      <button type="button" data-set-modo="voo" aria-pressed="true">Voo de câmera</button>
+    </div>
+  </div>
+</div>
+
 
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
@@ -183,6 +196,22 @@
         <li>Condomínios</li>
         <li>Incorporadoras</li>
       </ul>
+    </div>
+  </section>
+
+  <!-- ================= COMO TRABALHAMOS (modo convencional) ================= -->
+  <section class="section process" id="processo-convencional">
+    <div class="container">
+      <div class="section__head section__head--center reveal">
+        <span class="tag">Como trabalhamos</span>
+        <h2>Quatro etapas. Nenhuma surpresa.</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal"><span class="timeline__dot">1</span><h3>Visita técnica</h3><p>Entendemos a necessidade, o espaço e as restrições da operação.</p></li>
+        <li class="reveal"><span class="timeline__dot">2</span><h3>Proposta detalhada</h3><p>Escopo, cronograma e orçamento por etapa para a sua aprovação interna.</p></li>
+        <li class="reveal"><span class="timeline__dot">3</span><h3>Execução acompanhada</h3><p>Gestor dedicado e relatórios periódicos de andamento.</p></li>
+        <li class="reveal"><span class="timeline__dot">4</span><h3>Entrega e pós-obra</h3><p>Vistoria final, documentação completa e suporte de manutenção.</p></li>
+      </ol>
     </div>
   </section>
 

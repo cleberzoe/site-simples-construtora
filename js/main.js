@@ -108,6 +108,7 @@ document.documentElement.classList.remove('no-js');
 
   function render() {
     ticking = false;
+    if (!world.offsetHeight) return;
     var vw = window.innerWidth, vh = window.innerHeight;
     var rect = world.getBoundingClientRect();
     var total = world.offsetHeight - vh;
@@ -146,5 +147,38 @@ document.documentElement.classList.remove('no-js');
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(render); } }
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
+  window.addEventListener('modochange', function () { current = -1; render(); });
   render();
+})();
+
+/* Seletor de visualização: alterna entre o modo convencional e o voo de câmera */
+(function () {
+  var buttons = document.querySelectorAll('[data-set-modo]');
+  if (!buttons.length) return;
+  var conv = document.getElementById('processo-convencional') || document.getElementById('processo');
+  var world = document.querySelector('.world');
+
+  function apply(modo) {
+    document.body.dataset.modo = modo;
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.setModo === modo)); });
+    // o link "Como trabalhamos" do menu sempre leva à versão visível
+    if (modo === 'voo') { conv.id = 'processo-convencional'; world.id = 'processo'; }
+    else { world.id = 'processo-voo'; conv.id = 'processo'; }
+    conv.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
+    try { localStorage.setItem('modo-visualizacao', modo); } catch (e) {}
+    var url = new URL(window.location.href);
+    url.searchParams.set('modo', modo);
+    history.replaceState(null, '', url);
+    window.dispatchEvent(new Event('modochange'));
+  }
+
+  var fromUrl = new URL(window.location.href).searchParams.get('modo');
+  var saved = null;
+  try { saved = localStorage.getItem('modo-visualizacao'); } catch (e) {}
+  var start = fromUrl || saved || document.body.dataset.modo || 'voo';
+  apply(start === 'convencional' ? 'convencional' : 'voo');
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.dataset.setModo); });
+  });
 })();
