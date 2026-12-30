@@ -319,7 +319,7 @@ div.work__img::after { content: ""; position: absolute; inset: 0; opacity: .14; 
 :root { --bar-h: 0px; }
 .has-preview-bar { --bar-h: 44px; }
 .preview-bar { position: fixed; inset: 0 0 auto; z-index: 110; height: var(--bar-h); background: var(--carvao); color: #D6D6DA; font-size: .85rem; }
-.preview-bar__inner { height: 100%; display: flex; align-items: center; justify-content: center; gap: 1rem; }
+.preview-bar__inner { height: 100%; display: flex; align-items: center; justify-content: flex-end; gap: 1rem; }
 .preview-bar__switch { display: inline-flex; background: rgba(255,255,255,.08); border-radius: 999px; padding: 3px; }
 .preview-bar__switch button { font: inherit; font-family: var(--fonte-titulo); font-weight: 600; border: 0; background: transparent; color: #D6D6DA; padding: .35rem .9rem; border-radius: 999px; cursor: pointer; transition: background .2s, color .2s; }
 .preview-bar__switch button[aria-pressed="true"] { background: var(--laranja); color: var(--carvao); }
@@ -331,5 +331,6 @@ html { scroll-padding-top: calc(var(--header-h) + 44px); }
 [data-modo="voo"] .process { display: none; }
 @media (max-width: 600px) {
   .preview-bar__label { display: none; }
-  .preview-bar__inner::before { content: "Prévia:"; }
+  .preview-bar__inner { justify-content: center; }
+  .preview-bar__switch button { padding: .35rem .7rem; font-size: .78rem; }
 }
